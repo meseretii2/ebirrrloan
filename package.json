@@ -1,0 +1,13 @@
+{
+  "name": "ethiopia-loan-portal",
+  "version": "1.0.0",
+  "description": "Ethiopia Loan Portal (Amharic, Green Theme, ETP 30,000 - 500,000, Telegram Verification)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  }
+}
